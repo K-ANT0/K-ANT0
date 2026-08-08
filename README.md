@@ -12,7 +12,7 @@
   <br>
   <div>
   
-  ![](https://files.catbox.moe/11ajaw.png)
+  ![]()
     
   </div>
 
