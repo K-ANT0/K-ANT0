@@ -1,10 +1,10 @@
 <div align="center">
 
-  ![GitHub followers](https://img.shields.io/github/followers/K-ANT0?style=for-the-plastic&color=3fc59f&labelColor=0d1117&label=FOLLOWERS)
+  ![GitHub followers](https://img.shields.io/github/followers/K-ANT0?style=for-the-plastic&color=de5576&labelColor=26487a&label=FOLLOWERS)
 
   <div>
   
-  ![](https://komarev.com/ghpvc/?username=K-ANT0&style=plastic&color=26477a&label=⠀⠀_View+(⁠.⁠ ⁠❛⁠ ⁠ᴗ⁠ ⁠❛⁠.⁠)　&base=900133000000000)
+  ![](https://komarev.com/ghpvc/?username=K-ANT0&style=plastic&color=de5576&label=⠀⠀_View+Ი︵𐑼+　&base=913300000)
   </div>
 
   <br>
