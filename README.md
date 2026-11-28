@@ -4,7 +4,7 @@
 
   <div>
   
-  ![](https://komarev.com/ghpvc/?username=K-ANT0&style=plastic&color=131727&label=⠀⠀_View+Ი︵𐑼+　&base=913300000)
+  ![](https://komarev.com/ghpvc/?username=K-ANT0&style=plastic&color=2b2f4b&label=⠀⠀_View+Ი︵𐑼+　&base=913300000)
   </div>
 
   <br>
