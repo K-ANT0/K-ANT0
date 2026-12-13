@@ -39,11 +39,9 @@ T nói công khai là m cop luôn đó cho m bt mà sửa luôn , nhưng m dell 
 
 Còn chuyện style, lúc bạn t đã nói rõ là không cho m sử dụng nữa, rồi bn t xóa KB m, m quay sang nói ghét bạn t, nhưng vẫn tiếp tục sử dụng style của người ta , nói 1 đằng làm 1 nẻo. Nói thật, t không hiểu m lấy đâu ra tự tin để làm như thế luôn í 😇. Người ta đã thể hiện rõ thái độ không đồng ý, vậy mà m vẫn dùng như ko có chuyện gì xảy ra. dell thấy ngại àh?
 
-Còn những lần m nói này nói kia về bạn t không có nghĩa là t không để ý. T im lặng vì t không muốn mọi chuyện trở nên khó coi cũng không đồng nghĩa với việc t kệ m để m nói bn t sao cũng đc .
+Còn mấy lần m nói này nói kia về bạn t không có nghĩa là t không để ý. T im lặng vì t không muốn mọi chuyện trở nên khó coi cũng không đồng nghĩa với việc t kệ m để m nói bn t sao cũng đc .
 
- 
 
-mấy con bênh nó thì vô mà táp , dell lm đc gì ai chỉ biết ngồi gõ phím nói t thôi à 💔💔
 </a>
 </p>
    
