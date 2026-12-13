@@ -43,7 +43,7 @@ Còn chuyện style, lúc bạn t đã nói rõ là không cho m sử dụng n�
 
 Còn những lần m nói này nói kia về bạn t, t im lặng không phải vì t không biết, càng không có nghĩa là t không để ý. T im lặng vì t không muốn mọi chuyện trở nên khó coi. Nhưng im lặng không đồng nghĩa với việc t không kệ m nói bn t sao cũng đc.
 
-T nói rõ một lần cuối: vấn đề ở đây không đơn thuần là m sử dụng một style giống người khác, mà là m đã được nhắc nhở nhiều lần, đã biết người ta không đồng ý nhưng vẫn tiếp tục điều tối thiểu m cần làm là tôn trọng ngta 😄 
+T nói rõ một lần cuối vấn đề ở đây không đơn thuần là m sử dụng style giống người khác, mà là m đã được nhắc nhở nhiều lần, đã biết người ta không đồng ý nhưng vẫn tiếp tục điều tối thiểu m cần làm là tôn trọng ngta 😄 
 
 mấy con bênh nó thì vô mà táp , dell lm đc gì ai chỉ biết ngồi gõ phím nói t thôi à 💔💔
 </a>
