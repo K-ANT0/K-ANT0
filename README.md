@@ -35,11 +35,11 @@
 
 T đã nhắc m mấy lần r , đừng làm giống base của bạn t. T cũng đã lựa lời,nói giảm nói tránh để m tự hiểu và tự điều chỉnh r , m có bj điếc ko?  và t cũng nói thẳng là bn t ko cho m dùng r ý ? 
 
-T nói công khái là m cop luôn đó cho m bt mà sửa luôn , nhưng m dell thay đổi gì còn bày đặt ghost t? M nghĩ t tiếc gì cái bn đểu như m ? T không có nhu cầu phải níu kéo ai cả, nhất là một người đã nhờ vả t đủ thứ nhưng đến khi bị gì thì lại chọn cách né tránh thay vì nhìn nhận vấn đề?
+T nói công khai là m cop luôn đó cho m bt mà sửa luôn , nhưng m dell thay đổi gì còn bày đặt ghost t? M nghĩ t tiếc gì cái bn đểu như m ? T không có nhu cầu phải níu kéo ai cả, nhất là một người đã nhờ vả t đủ thứ nhưng đến khi bị gì thì lại chọn cách né tránh thay vì nhìn nhận vấn đề?
 
-Còn chuyện style, lúc bạn t đã nói rõ là không cho m sử dụng nữa, rồi bn t xóa KB m, m quay sang nói ghét bạn t, nhưng vẫn tiếp tục sử dụng style của người ta , nói 1 đằng làm 1 nẻo. Nói thật, t không hiểu m lấy đâu ra sự tự tin để làm như thế luôn í 😇. Người ta đã thể hiện rõ thái độ không đồng ý, vậy mà m vẫn cứ dùng như thể chưa có chuyện gì xảy ra. dell thấy ngại àh?
+Còn chuyện style, lúc bạn t đã nói rõ là không cho m sử dụng nữa, rồi bn t xóa KB m, m quay sang nói ghét bạn t, nhưng vẫn tiếp tục sử dụng style của người ta , nói 1 đằng làm 1 nẻo. Nói thật, t không hiểu m lấy đâu ra tự tin để làm như thế luôn í 😇. Người ta đã thể hiện rõ thái độ không đồng ý, vậy mà m vẫn dùng như ko có chuyện gì xảy ra. dell thấy ngại àh?
 
- m có biết lý do tại sao bạn t xóa KB của m không? Đừng mặc định  là bn t thế bày thế kia . Lúc mà mồm van dell cs bn , Ngay từ lần đầu t giới thiệu bn t với m,  m nói hỏi nó mấy câu vô duyên vỗn lài ạ , khiến người ta mất thiện cảm ngay từ ấn tượng đầu tiên luôn ý ? đừng đổ cứt lên đầu bn t 😄😄 . 
+ m có biết lý do tại sao bạn t xóa KB của m không? Đừng nghĩ là bn t thế này thế kia . Lúc mà mồm van dell cs bn , Ngay từ lần đầu t giới thiệu bn t với m,  m nói hỏi nó mấy câu vô duyên vỗn lài ạ , khiến người ta mất thiện cảm ngay từ ấn tượng đầu tiên luôn ý ? đừng đổ cứt lên đầu bn t 😄😄 . 
 
 Còn những lần m nói này nói kia về bạn t, t im lặng không phải vì t không biết, càng không có nghĩa là t không để ý. T im lặng vì t không muốn mọi chuyện trở nên khó coi. Nhưng im lặng không đồng nghĩa với việc t không kệ m nói bn t sao cũng đc.
 
